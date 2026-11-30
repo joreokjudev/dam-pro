@@ -12,8 +12,16 @@ public class Ejercicio7 {
      */
     public static void main(String[] args) {
         System.out.println("Misión 07: proyecto preparado");
-        // TODO: Crea los objetos con nombres descriptivos.
-        // TODO: Ejecuta las pruebas indicadas en el README.
-        // Elimina el mensaje inicial cuando hayas completado las pruebas.
+        System.out.println("Misión 07: proyecto preparado");
+        Armadura armadura = new Armadura("Alpha", 80);
+        armadura.recibirGolpe();
+        armadura.recibirGolpe();
+        armadura.recibirGolpe();
+        armadura.recibirGolpe();
+        armadura.recibirGolpe();
+
+        System.out.println(armadura);
     }
 }
+
+
