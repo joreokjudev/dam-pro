@@ -2,8 +2,8 @@ package mision07;
 
 /**
  * Representa una armadura del videojuego.
- * @author Alumno
- * @version 1.0
+ * @author joreokjudev
+ * @version 1.0.1
  */
 public class Armadura {
     // TODO: Declara los atributos según el README.

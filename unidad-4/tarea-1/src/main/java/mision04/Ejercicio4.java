@@ -13,7 +13,7 @@ public class Ejercicio4 {
     public static void main(String[] args) {
         System.out.println("Misión 04: proyecto preparado");
         Monedero monedero = new Monedero("Shadow");
-        Monedero monedero2 = new Monedero("Carlos");
+        Monedero monedero2 = new Monedero("Ghost");
 
         monedero.ganarMonedas(50);
         monedero.gastarMonedas(80);

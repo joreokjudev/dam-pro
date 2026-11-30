@@ -2,8 +2,8 @@ package mision08;
 
 /**
  * Representa un cofre del videojuego.
- * @author Alumno
- * @version 1.0
+ * @author joreokjudev
+ * @version 1.0.1
  */
 public class Cofre {
     // TODO: Declara los atributos según el README.

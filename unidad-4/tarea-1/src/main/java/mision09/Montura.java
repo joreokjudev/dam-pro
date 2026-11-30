@@ -2,8 +2,8 @@ package mision09;
 
 /**
  * Representa una montura del videojuego.
- * @author Alumno
- * @version 1.0
+ * @author joreokjudev
+ * @version 1.0.1
  */
 public class Montura {
     // TODO: Declara los atributos según el README.

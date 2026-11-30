@@ -12,8 +12,30 @@ public class Ejercicio5 {
      */
     public static void main(String[] args) {
         System.out.println("Misión 05: proyecto preparado");
-        // TODO: Crea los objetos con nombres descriptivos.
-        // TODO: Ejecuta las pruebas indicadas en el README.
-        // Elimina el mensaje inicial cuando hayas completado las pruebas.
+        PerfilJugador perfilJugador = new PerfilJugador("Shadow");
+        PerfilJugador perfilJugador2 = new PerfilJugador("Ghost");
+
+
+        perfilJugador.ganarExperiencia(40);
+        perfilJugador.ganarExperiencia(60);
+        perfilJugador.subirNivel();
+        perfilJugador2.ganarExperiencia(-10);
+        perfilJugador2.subirNivel();
+
+        System.out.println(perfilJugador);
+        System.out.println(perfilJugador2);
+        /**
+        if (perfilJugador.equals(perfilJugador2)) {
+            System.out.println("Son el mismo perfil de jugador");
+        }else {
+            System.out.println("Son diferentes perfiles de jugador");
+        }
+        **/
+
+        if (perfilJugador.equals(perfilJugador2)) {
+            System.out.println("A subido de nivel");
+        }else {
+            System.out.println("No ha subido de nivel");
+        }
     }
 }

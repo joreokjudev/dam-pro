@@ -2,8 +2,8 @@ package mision07;
 
 /**
  * Programa de prueba de la misión 7.
- * @author Alumno
- * @version 1.0
+ * @author joreokjudev
+ * @version 1.0.1
  */
 public class Ejercicio7 {
     /**
