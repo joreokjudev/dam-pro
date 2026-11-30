@@ -2,8 +2,8 @@ package mision05;
 
 /**
  * Representa el perfil de un jugador del videojuego.
- * @author Alumno
- * @version 1.0
+ * @author joreokjudev
+ * @version 1.0.1
  */
 public class PerfilJugador {
     // TODO: Declara los atributos según el README.
